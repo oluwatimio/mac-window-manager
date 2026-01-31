@@ -1,0 +1,32 @@
+{
+  "source": "/Users/timi/github/window/window/Views/WindowTile.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Minimized",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Assign Shortcut...",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 127
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove Shortcut",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 131
+        }
+      }
+    ]
+  },
+  "version": 1
+}

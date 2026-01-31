@@ -1,0 +1,12 @@
+{
+  "/Users/timi/github/window/window/Models/WindowInfo.swift" : {
+    "abi-baseline-json" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window.abi.json",
+    "const-values" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.swiftconstvalues",
+    "dependencies" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.d",
+    "diagnostics" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.dia",
+    "objc-header" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-Swift.h",
+    "swiftdoc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window.swiftdoc",
+    "swiftmodule" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window.swiftmodule",
+    "swiftsourceinfo" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window.swiftsourceinfo"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "" : {
+    "const-values" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.swiftconstvalues",
+    "dependencies" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.d",
+    "diagnostics" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.dia",
+    "emit-module-dependencies" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary-emit-module.dia",
+    "pch" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/window-primary.swiftdeps"
+  },
+  "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/timi/github/window/window/ContentView.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/timi/github/window/window/Models/WindowInfo.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/WindowInfo.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowInfo.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowInfo.o"
+  },
+  "/Users/timi/github/window/window/Services/HotkeyManager.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/HotkeyManager.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/HotkeyManager.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/HotkeyManager.o"
+  },
+  "/Users/timi/github/window/window/Services/WindowManager.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/WindowManager.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowManager.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowManager.o"
+  },
+  "/Users/timi/github/window/window/Views/SettingsView.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/timi/github/window/window/Views/ShortcutRecorderView.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/ShortcutRecorderView.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/ShortcutRecorderView.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/ShortcutRecorderView.o"
+  },
+  "/Users/timi/github/window/window/Views/WindowPickerPanel.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/WindowPickerPanel.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowPickerPanel.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowPickerPanel.o"
+  },
+  "/Users/timi/github/window/window/Views/WindowTile.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/WindowTile.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowTile.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/WindowTile.o"
+  },
+  "/Users/timi/github/window/window/windowApp.swift" : {
+    "index-unit-output-path" : "/window.build/Release/window.build/Objects-normal/arm64/windowApp.o",
+    "llvm-bc" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/windowApp.bc",
+    "object" : "/Users/timi/github/window/build/Build/Intermediates.noindex/window.build/Release/window.build/Objects-normal/arm64/windowApp.o"
+  }
+}

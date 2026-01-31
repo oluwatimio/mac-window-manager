@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/timi/github/window/build/Build/Products/Release/window.app/Contents/MacOS/window'
+relocations:     []
+...

@@ -7,18 +7,15 @@
 
 import SwiftUI
 
+/// Main content view - shown in window picker panel
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        WindowPickerView()
     }
 }
-
+ 
 #Preview {
     ContentView()
+        .frame(width: 800, height: 500)
+        .preferredColorScheme(.dark)
 }
